@@ -1,0 +1,17 @@
+[project]
+name = "base-usdc-reconciliation-engine"
+version = "0.1.0"
+description = "Deterministic Base USDC payment reconciliation engine with replay idempotency and Decimal math."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test*.py"]
+pythonpath = ["."]
+addopts = "-p no:cacheprovider"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
